@@ -84,7 +84,7 @@ This exits with status 1 and prints `The email is empty.`.
 Windows PowerShell setup:
 
 ```powershell
-python -m venv .venv
+py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 $env:GEMINI_API_KEY = "your-key-here"
